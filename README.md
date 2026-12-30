@@ -398,6 +398,7 @@ Automatic URL submission to IndexNow on every content update via GitHub Actions.
 - [The 10-Year Paradigm Shift: MCP and the Death of REST APIs](https://www.wenboom.com/trends/mcp-protocol-enterprise-impact)
 - [Convert REST API to MCP Server: Production-Grade Migration Guide](https://www.wenboom.com/trends/rest-api-to-mcp-server)
 - [Serverless vs VPS: Hard-Data Cost & Latency Blueprint](https://www.wenboom.com/trends/serverless-vs-vps-2026-cloud-cost-roi)
+- [Compare step-level token observations in two n8n mission passes](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json)
 
 ### Advanced
 
